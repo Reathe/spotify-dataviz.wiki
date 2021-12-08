@@ -1,7 +1,7 @@
 ## Problème abordé
 L'objectif de ce projet est de visualiser les habitudes d'écoute musicales. De nombreux outils sont déjà à disposition pour répondre à ce besoin. Ainsi, ce projet a pour but particulier de répondre à ces deux nécessités : des analyses des habitudes d'écoutes des artistes et des comparaisons entre différentes données.
 
-Les différentes visualisations comporteront nottament les habitudes d'écoute :
+Les différentes visualisations comporteront notamment les habitudes d'écoute :
 - Beaucoup d'artistes & peu de chansons par artiste (large) vs. l'inverse (profond)
 - Eclectique en genres musicaux ou plutôt chauvin
 - Tendance à écouter des albums (presque au complet) ou des playlists avec seulement quelques chasons par artiste
